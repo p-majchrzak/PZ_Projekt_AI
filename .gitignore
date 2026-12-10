@@ -1,1 +1,15 @@
+build/
+.venv/
+.vscode/
 .DS_Store
+__pycache__/
+*.pyc
+
+docs/html/
+docs/latex/
+
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
